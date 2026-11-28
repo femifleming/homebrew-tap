@@ -1,6 +1,6 @@
 cask "cloudfin" do
-  version "1.3.0,1.2.0"
-  sha256 "8f2fa180c4b4e004af6e53e649f177eae70b1555a0ed725e19486669d7f6c076"
+  version "1.3.0,1.4.6"
+  sha256 "792d4af6cc0f28a3dae718a1fe5acc329b28ab5726638c7413aab726104191fd"
 
   url "https://github.com/femifleming/faltung/releases/download/v#{version.csv.second}/faltung-macOS.zip"
   name "cloudfin"
