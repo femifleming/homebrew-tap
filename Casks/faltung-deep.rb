@@ -1,10 +1,10 @@
 cask "faltung-deep" do
-  version "1.4.7"
-  sha256 "6417ea52670bfe8dff0791671d9b04e924b31db0e1ffd1b2b7d86fdf7b124b68"
+  version "1.4.8"
+  sha256 "5c6924b47e47ffebe5bff4ba0d299aa375f8bf08e1e0c14367b48451c1d16769"
 
   url "https://github.com/femifleming/faltung/releases/download/v#{version}/faltung-deep-macOS.zip"
   name "faltung deep"
-  desc "Deep house drums, effects, chord stabs and a DAW (faltung in dark mode)"
+  desc "Deep house drums, effects and chord stabs (faltung in dark mode)"
   homepage "https://github.com/femifleming/faltung"
 
   livecheck do
@@ -33,8 +33,6 @@ cask "faltung-deep" do
   app "faltung-deep-macOS/faltung deep sb1/faltung deep sb1.app", target: "faltung deep/faltung deep sb1.app"
   app "faltung-deep-macOS/ballonwinkel deep/ballonwinkel deep.app", target: "faltung deep/ballonwinkel deep.app"
   app "faltung-deep-macOS/ballonpaleis deep/ballonpaleis deep.app", target: "faltung deep/ballonpaleis deep.app"
-  app "faltung-deep-macOS/faltung deep sndstudio/faltung deep sndstudio.app",
-      target: "faltung deep/faltung deep sndstudio.app"
   audio_unit_plugin "faltung-deep-macOS/faltung deep kt1/faltung deep kt1.component"
   audio_unit_plugin "faltung-deep-macOS/faltung deep kt2/faltung deep kt2.component"
   audio_unit_plugin "faltung-deep-macOS/faltung deep bd1/faltung deep bd1.component"
@@ -103,7 +101,7 @@ cask "faltung-deep" do
   end
 
   caveats <<~EOS
-    The apps are in /Applications/faltung deep (faltung deep sndstudio, the standalone DAW, is an app only).
+    The apps are in /Applications/faltung deep. The DAW, sndstudio, carries both suites: it comes with the faltung cask.
     Manual: faltung deep Manual.pdf, https://github.com/femifleming/faltung
   EOS
 end

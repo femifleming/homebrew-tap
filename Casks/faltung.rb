@@ -1,6 +1,6 @@
 cask "faltung" do
-  version "1.4.7"
-  sha256 "38c2c496dbbb34e8e9b6a5fb7cbd712a34cb3391620b004a857554956bb5aa28"
+  version "1.4.8"
+  sha256 "5f9dc6ec1ac3a9253525c70c6f64c30106ff94e33694d47db98f8ea27df874b6"
 
   url "https://github.com/femifleming/faltung/releases/download/v#{version}/faltung-macOS.zip"
   name "faltung"
