@@ -1,6 +1,6 @@
 cask "faltung-deep" do
-  version "1.4.6"
-  sha256 "587276fe38fd2759833c079c79a492621121f96b748d557b20f6320338b42b10"
+  version "1.4.7"
+  sha256 "6417ea52670bfe8dff0791671d9b04e924b31db0e1ffd1b2b7d86fdf7b124b68"
 
   url "https://github.com/femifleming/faltung/releases/download/v#{version}/faltung-deep-macOS.zip"
   name "faltung deep"

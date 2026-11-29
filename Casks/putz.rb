@@ -1,6 +1,6 @@
 cask "putz" do
-  version "1.0.0,1.4.6"
-  sha256 "28bac5e532bb5890cf19f3c487ec1b1cc7317a17dd9b2930a4b5fa5e1a984520"
+  version "1.0.0,1.4.7"
+  sha256 "ba12c62edebbb7596de5eb0b9db5c4013cf73be316a2931ac2e8a2c0085593cc"
 
   url "https://github.com/femifleming/faltung/releases/download/v#{version.csv.second}/putz-macOS.zip"
   name "putz"

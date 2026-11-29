@@ -1,6 +1,6 @@
 cask "umleitung" do
-  version "1.0.0,1.4.6"
-  sha256 "90927feead77c8328d319fbe9456957585e2805751ac1e945f105c43530ad95a"
+  version "1.0.1,1.4.7"
+  sha256 "2d451da447e2c6fa1f788e76332feebd0a438b0a4649c3f6d35c0407886a8c73"
 
   url "https://github.com/femifleming/faltung/releases/download/v#{version.csv.second}/umleitung-macOS.zip"
   name "umleitung"
