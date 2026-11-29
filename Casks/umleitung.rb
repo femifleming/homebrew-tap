@@ -1,15 +1,15 @@
 cask "umleitung" do
-  version "1.0.1,1.4.7"
-  sha256 "2d451da447e2c6fa1f788e76332feebd0a438b0a4649c3f6d35c0407886a8c73"
+  version "1.1.0"
+  sha256 "1ce99ca08334a3971a3672e48b7089f3910c1f7f586949a5cbf45f60fd0c1060"
 
-  url "https://github.com/femifleming/faltung/releases/download/v#{version.csv.second}/umleitung-macOS.zip"
+  url "https://github.com/femifleming/umleitung/releases/download/v#{version}/umleitung-macOS.zip"
   name "umleitung"
   desc "Audio router, processor and recorder with virtual devices and app capture"
-  homepage "https://github.com/femifleming/faltung"
+  homepage "https://github.com/femifleming/umleitung"
 
-  # umleitung ships with faltung's releases (two versions: umleitung's own, and the faltung release it is in)
   livecheck do
-    skip "Released with faltung"
+    url :url
+    strategy :github_latest
   end
 
   depends_on arch: :arm64
