@@ -4,8 +4,8 @@ cask "neurosonde" do
 
   url "https://github.com/femifleming/neurosonde/releases/download/v#{version}/Neurosonde-macOS.zip"
   name "Neurosonde"
-  name "Neurosonde Space"
-  desc "Audio effect that trains a neural network on what it hears and resynthesises it"
+  name "Neurogrande"
+  desc "Neural resynthesis effect with radio, weather and story-driven control"
   homepage "https://github.com/femifleming/neurosonde"
 
   livecheck do
@@ -16,11 +16,9 @@ cask "neurosonde" do
   depends_on macos: :monterey
 
   app "Neurosonde-macOS/Neurosonde/Neurosonde.app"
-  app "Neurosonde-macOS/Neurosonde Space/Neurosonde Space.app"
-  audio_unit_plugin "Neurosonde-macOS/Neurosonde/Neurosonde.component"
-  audio_unit_plugin "Neurosonde-macOS/Neurosonde Space/Neurosonde Space.component"
+  app "Neurosonde-macOS/Neurogrande/Neurogrande.app"
   vst3_plugin "Neurosonde-macOS/Neurosonde/Neurosonde.vst3"
-  vst3_plugin "Neurosonde-macOS/Neurosonde Space/Neurosonde Space.vst3"
+  vst3_plugin "Neurosonde-macOS/Neurogrande/Neurogrande.vst3"
 
   # the builds are ad-hoc signed, not notarised: clear the download quarantine (before they're moved
   # into place) so they open
