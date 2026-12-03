@@ -1,6 +1,6 @@
 cask "quell" do
-  version "1.4.0"
-  sha256 "dfb5891f61d7c83f9e0527a98f0a07d79df3606f9e667cbd9d50541787c3dac7"
+  version "1.5.0"
+  sha256 "990cfa78e5102994aa2960dbf40dd530edd62a4ac7991add301cd108fd2b7400"
 
   url "https://github.com/femifleming/poppsphere-bundle/releases/download/v#{version}/poppsphere-bundle-macOS.zip"
   name "quell"
@@ -16,7 +16,6 @@ cask "quell" do
 
   app "poppsphere-bundle-macOS/Quell/Quell.app"
   audio_unit_plugin "poppsphere-bundle-macOS/Quell/Quell.component"
-  vst_plugin "poppsphere-bundle-macOS/Quell/Quell.vst"
   vst3_plugin "poppsphere-bundle-macOS/Quell/Quell.vst3"
 
   # the builds are ad-hoc signed, not notarised: clear the download quarantine (before they're moved

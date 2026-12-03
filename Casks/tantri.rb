@@ -1,6 +1,6 @@
 cask "tantri" do
-  version "1.2.0"
-  sha256 "59af9a36da8a24034386931db3b3645ba6a2fb29573eac95a01401528c1d413a"
+  version "1.3.0"
+  sha256 "492d7eb59a98242349201a39d4ffea9af700f26914b27e23d38e29f55b201875"
 
   url "https://github.com/femifleming/tantri/releases/download/v#{version}/Tantri-macOS.zip"
   name "Tantri"
@@ -20,12 +20,11 @@ cask "tantri" do
   audio_unit_plugin "Tantri-macOS/Tantri/Tantri.component"
   audio_unit_plugin "Tantri-macOS/Tantri Akasha/Tantri Akasha.component"
   audio_unit_plugin "Tantri-macOS/Tantri Akasha/Tantri Akasha FX.component"
-  vst_plugin "Tantri-macOS/Tantri/Tantri.vst"
-  vst_plugin "Tantri-macOS/Tantri Akasha/Tantri Akasha.vst"
-  vst_plugin "Tantri-macOS/Tantri Akasha/Tantri Akasha FX.vst"
   vst3_plugin "Tantri-macOS/Tantri/Tantri.vst3"
   vst3_plugin "Tantri-macOS/Tantri Akasha/Tantri Akasha.vst3"
   vst3_plugin "Tantri-macOS/Tantri Akasha/Tantri Akasha FX.vst3"
+  artifact "Tantri-macOS/Tantri Akasha/Tantri Akasha.clap", target: "~/Library/Audio/Plug-Ins/CLAP/Tantri Akasha.clap"
+  artifact "Tantri-macOS/Tantri Akasha/Tantri Akasha FX.clap", target: "~/Library/Audio/Plug-Ins/CLAP/Tantri Akasha FX.clap"
 
   # the builds are ad-hoc signed, not notarised: clear the download quarantine (before they're moved
   # into place) so they open
