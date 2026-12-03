@@ -27,9 +27,8 @@ The apps and plug-ins are signed but not notarised. The casks clear the download
 | `brew install --cask femifleming/tap/openprocess` | **openprocess**: loop workspace after Oval's ovalprocess, with a timeline up to 30 minutes that cuts or glides between scenes, and a spectral freeze. App, AU, VST3 | [poppsphere-bundle](https://github.com/femifleming/poppsphere-bundle) |
 | `brew install --cask femifleming/tap/openfield` | **openfield**: openprocess as an Ambisonics encoder (1st–7th order): 12 motions incl. boids and lorenz, a turnable globe, a spatial meter, glides between scenes (formerly opensphere). App, AU, VST3, CLAP | [poppsphere-bundle](https://github.com/femifleming/poppsphere-bundle) |
 | `brew install --cask femifleming/tap/quell` | **Quell**: dynamic resonance suppressor. App, AU, VST3 | [poppsphere-bundle](https://github.com/femifleming/poppsphere-bundle) |
-| `brew install --cask femifleming/tap/faltung` | **faltung**: drums, processes and bass for minimal, microhouse and dubstep: kt1 kit and kt2 loop drum machines, eight drum modules (bd1 sd2 rm3 hh4 cp6 pc7 cl8 tm9), six effects (mc3 micro, dl4 dub, rv5 room, sw6 swing, fl7 filter, gl8 glue), wb1 wub (dubstep / neuro bass) and ms0 master; ConvoSolution (convolution reverb), ObliqSound and ObliqSonic (synth and its Ambisonics twin), ballonwinkel and ballonpaleis (the faltung twins of the Balloon Shop and Palace); and sndstudio, a standalone DAW built from the suite (app only). Apps (in /Applications/faltung), AU, VST3, VST2; PDF manuals | [faltung](https://github.com/femifleming/faltung) |
-| `brew install --cask femifleming/tap/faltung-deep` | **faltung deep**: faltung's dark mode, for deep house — kt1 kit, kt2 loop, eight drum modules, six effects, sb1 stabs (chord stabs, organ, electric piano, pads, sub bass), ballonwinkel deep and ballonpaleis deep, and faltung deep sndstudio, the standalone DAW (app only). Apps (in /Applications/faltung deep), AU, VST3, VST2; PDF manual | [faltung](https://github.com/femifleming/faltung) |
-| `brew install --cask femifleming/tap/partials` | **Partials**: additive synthesizer with image resynthesis, in the faltung look. App, AU, VST3, VST2; PDF manual | [faltung](https://github.com/femifleming/faltung/tree/main/partials) |
+| `brew install --cask femifleming/tap/faltung` | **faltung**: drums, processes and bass for minimal, microhouse, deep house and dubstep: kt1 kit and kt2 loop drum machines, eight drum modules (bd1 sd2 rm3 hh4 cp6 pc7 cl8 tm9), six effects (mc3 micro, dl4 dub, rv5 room, sw6 swing, fl7 filter, gl8 glue), wb1 wub (dubstep / neuro bass) and ms0 master, each with a DEEP button (faltung's deep-house mode, formerly the separate faltung deep); ConvoSolution (convolution reverb), ObliqSound and ObliqSonic (synth and its third-order Ambisonics twin, also a CLAP); and sndstudio, a standalone DAW built from the suite (app only). Apps (in /Applications/faltung), AU, VST3 (ObliqSonic also CLAP); PDF manuals. Each product is also a cask of its own: see below | [faltung](https://github.com/femifleming/faltung) |
+| `brew install --cask femifleming/tap/partials` | **Partials**: additive synthesizer with image resynthesis, in the faltung look. App, AU, VST3; PDF manual | [faltung](https://github.com/femifleming/faltung/tree/main/partials) |
 | `brew install --cask femifleming/tap/spreekbuis` | **spreekbuis**: Dutch as an instrument — the Tongval course's words as a tempo-synced lesson loop with karaoke and MIDI out, a granular word cloud with whispered translations, a vowel-chart formant pad, the Dutch g, and an Orca UDP bridge; renders its voice bank with the Mac's best Dutch voice. App, AU, VST3; PDF manual | [spreekbuis](https://github.com/femifleming/spreekbuis) |
 | `brew install --cask femifleming/tap/spraakmaker` | **spraakmaker**: speech computer instrument (Klatt formant synthesis, English and Dutch; an homage after the Phonemer by moddict) with vocoder and vosinger modes, microtonal tunings, 100 presets. App, AU, VST3; PDF manual | [spreekbuis](https://github.com/femifleming/spreekbuis) |
 | `brew install --cask femifleming/tap/sleepcousonique` | **sleepcousonique**: dream-journal patch language and modular editor for the Teenage Engineering SP-1, with its SP-1 firmware. App (macOS; Windows zip on the releases page) | [sleepcousonique](https://github.com/femifleming/sleepcousonique) |
@@ -48,6 +47,21 @@ The apps and plug-ins are signed but not notarised. The casks clear the download
 | `brew install --cask femifleming/tap/uniqlo-screensaver` | **UNIQLO SCREENSAVER** (unofficial fan rebuild): the old Flash UNIQLO SCREENSAVER and UNIQLOCK seasons 1–6 as a native macOS screen saver, with its films and music (about 750 MB). Not affiliated with UNIQLO. Screen saver (macOS 13+; Windows zip on the releases page) | [uniqlo-screensaver](https://github.com/femifleming/uniqlo-screensaver) |
 
 
+### faltung, one product at a time
+
+Every faltung product is its own cask too (instead of the whole `faltung` cask, not beside it; Partials and Cloudfin are listed above):
+
+| Install | What you get |
+|---|---|
+| `brew install --cask femifleming/tap/faltung-kt1` … `faltung-kt2` | kt1 kit / kt2 loop drum machine |
+| `faltung-bd1` `faltung-sd2` `faltung-rm3` `faltung-hh4` `faltung-cp6` `faltung-pc7` `faltung-cl8` `faltung-tm9` | the eight drum modules |
+| `faltung-mc3` `faltung-dl4` `faltung-rv5` `faltung-sw6` `faltung-fl7` `faltung-gl8` | the six effects |
+| `faltung-wb1` · `faltung-ms0` | wub bass · master |
+| `faltung-sndstudio` | the standalone DAW (app only) |
+| `convosolution` · `obliqsound` · `obliqsonic` | convolution reverb · synth · its Ambisonics twin (also a CLAP) |
+
+Each is App, AU, VST3 with its manual; prefix the names with `femifleming/tap/`. Without Homebrew, or on Windows and Linux: the single downloads on the [faltung releases page](https://github.com/femifleming/faltung/releases/latest).
+
 ### Everything at once
 
 ```sh
@@ -58,7 +72,7 @@ brew install --cask femifleming/tap/chloaelis femifleming/tap/chloaeilius \
   femifleming/tap/pinkiepiesballoonshop femifleming/tap/pinkiepiesballoonpalace \
   femifleming/tap/orca-seaflake femifleming/tap/pilot-sealflake \
   femifleming/tap/openprocess femifleming/tap/openfield femifleming/tap/quell femifleming/tap/sleepcousonique \
-  femifleming/tap/faltung femifleming/tap/faltung-deep femifleming/tap/partials \
+  femifleming/tap/faltung femifleming/tap/partials \
   femifleming/tap/spreekbuis femifleming/tap/spraakmaker femifleming/tap/tantri femifleming/tap/neurosonde \
   femifleming/tap/sondugrande femifleming/tap/sondugrande-plugin femifleming/tap/oneirophone femifleming/tap/tongval \
   femifleming/tap/umleitung

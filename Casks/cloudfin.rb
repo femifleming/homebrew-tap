@@ -1,29 +1,27 @@
 cask "cloudfin" do
-  version "1.3.0,1.4.7"
-  sha256 "38c2c496dbbb34e8e9b6a5fb7cbd712a34cb3391620b004a857554956bb5aa28"
+  version "1.5.0"
+  sha256 "99193ac5a325967bd10f67ad27a6cdb264eb65869e402bf7896614f6449114f1"
 
-  url "https://github.com/femifleming/faltung/releases/download/v#{version.csv.second}/faltung-macOS.zip"
+  url "https://github.com/femifleming/faltung/releases/download/v#{version}/Cloudfin-macOS.zip"
   name "cloudfin"
-  desc "Dreamy, floating multi-effect in any order (part of the faltung bundle)"
+  desc "Dreamy, floating multi-effect in any order (part of faltung)"
   homepage "https://github.com/femifleming/faltung"
 
-  # Cloudfin ships inside faltung's releases (two versions: Cloudfin's own, and the faltung release it is in)
   livecheck do
-    skip "Released with faltung"
+    url :url
+    strategy :github_latest
   end
 
   depends_on :macos
 
-  app "faltung-macOS/Cloudfin/Cloudfin.app"
-  audio_unit_plugin "faltung-macOS/Cloudfin/Cloudfin.component"
-  vst_plugin "faltung-macOS/Cloudfin/Cloudfin.vst"
-  vst3_plugin "faltung-macOS/Cloudfin/Cloudfin.vst3"
+  vst3_plugin "Cloudfin-macOS/Cloudfin.vst3"
+  app "Cloudfin-macOS/Cloudfin.app"
+  audio_unit_plugin "Cloudfin-macOS/Cloudfin.component"
 
-  # the builds are ad-hoc signed, not notarised: clear the download quarantine (before they're moved
-  # into place) so they open
+  # the builds are ad-hoc signed, not notarised: clear the download quarantine so they open
   preflight_steps do
     run "/usr/bin/xattr",
-        args:         ["-dr", "com.apple.quarantine", "faltung-macOS/Cloudfin"],
+        args:         ["-dr", "com.apple.quarantine", "Cloudfin-macOS"],
         chdir:        ".",
         must_succeed: false
   end
