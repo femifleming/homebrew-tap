@@ -1,8 +1,8 @@
 class OrcaSeaflakeTerminal < Formula
   desc "Orca Seaflake live-coding grid sequencer for the terminal, with Song Mode"
   homepage "https://github.com/femifleming/orca_seaflake/tree/main/terminal"
-  url "https://github.com/femifleming/orca_seaflake/releases/download/v0.10.2/orca-seaflake-terminal-0.10.2.tgz"
-  sha256 "3257e6f1ebd322923b5c3649cf63afa3b68c1583a0e9d6b30ffb5657f4d8d00a"
+  url "https://github.com/femifleming/orca_seaflake/releases/download/v0.11.1/orca-seaflake-terminal-0.11.1.tgz"
+  sha256 "2ab7368fac689dc232a138b90fb93509d3a152e154e5d50bee3b6979a84f331f"
   license "MIT"
 
   livecheck do

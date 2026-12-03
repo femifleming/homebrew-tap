@@ -1,6 +1,6 @@
 cask "pilot-sealflake" do
-  version "1.1.1,0.10.2"
-  sha256 "e0865a84390ff8b7576862c39294e10a42146a90cdb3f46cf3c38fd5702d4c6c"
+  version "1.2.0,0.11.1"
+  sha256 "0fe28a0b8ed0cb8f92bbe3063963de364ca1b244d920d2b0de96036e068ccf66"
 
   url "https://github.com/femifleming/orca_seaflake/releases/download/v#{version.csv.second}/Pilot-Sealflake-#{version.csv.first}-macos.zip"
   name "pilot sealflake"

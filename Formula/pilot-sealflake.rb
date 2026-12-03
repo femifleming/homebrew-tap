@@ -1,7 +1,7 @@
 class PilotSealflake < Formula
   desc "Synth for Orca with Teletype and Just Friends built in (app, VST3, LV2)"
   homepage "https://github.com/femifleming/orca_seaflake/tree/main/pilot"
-  version "1.1.1"
+  version "1.2.0"
   license "GPL-2.0-only"
 
   # macOS users: brew install --cask femifleming/tap/pilot-sealflake
@@ -9,12 +9,12 @@ class PilotSealflake < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/femifleming/orca_seaflake/releases/download/v0.10.2/Pilot-Sealflake-1.1.1-linux-x64.tar.gz"
-      sha256 "9a93252bc2b14c51c195adefe5a7b30da0d5f882e69110910a5a4352545b531a"
+      url "https://github.com/femifleming/orca_seaflake/releases/download/v0.11.1/Pilot-Sealflake-1.2.0-linux-x64.tar.gz"
+      sha256 "d81c60a11ae3d3831923058148df47b2da35f35bb94e2fe8268a1c1edac246a7"
     end
     on_arm do
-      url "https://github.com/femifleming/orca_seaflake/releases/download/v0.10.2/Pilot-Sealflake-1.1.1-linux-arm64.tar.gz"
-      sha256 "cf3a017df081628fd5922026f56b34835a3a676476ec5524816d056fb5358f6c"
+      url "https://github.com/femifleming/orca_seaflake/releases/download/v0.11.1/Pilot-Sealflake-1.2.0-linux-arm64.tar.gz"
+      sha256 "5068e0f76a1cc6d03866e4a866e7f33a69c6b76e8b99aee6be400f856c22db21"
     end
   end
 
