@@ -1,11 +1,11 @@
 cask "spreekbuis" do
-  version "2.0.0"
-  sha256 "26bc9677113a96091f33422fea5dd846a73310e2a4fb5ca18a6835ef386ab6d6"
+  version "2.1.0"
+  sha256 "cf7f978ff2c37b13c2af8a08efeea470815802340b621c39f3405e3d5a637678"
 
-  url "https://github.com/femifleming/spreek/releases/download/v#{version}/spreek-macOS.zip"
+  url "https://github.com/femifleming/spreekbuis/releases/download/v#{version}/spreek-macOS.zip"
   name "spreekbuis"
   desc "Dutch as an instrument with a speech computer inside (absorbs spraakmaker)"
-  homepage "https://github.com/femifleming/spreek"
+  homepage "https://github.com/femifleming/spreekbuis"
 
   livecheck do
     url :url
@@ -33,7 +33,7 @@ cask "spreekbuis" do
     Spreekbuis 2.0 is one plug-in: the word bank's layers and the speech computer that used to be
     Spraakmaker. Old Spreekbuis sessions open unchanged; Spraakmaker presets and states import from the
     preset menu (open of importeer). The recorded voice: until you render one, a built-in formant voice
-    speaks; unzip spreek-macOS.zip (or clone https://github.com/femifleming/spreek) and run
+    speaks; unzip spreek-macOS.zip (or clone https://github.com/femifleming/spreekbuis) and run
     Spreekbuis/tools/render.sh (see the manual for Voxtral / Piper). Manual: Spreekbuis Manual.pdf in the zip.
   EOS
 end
