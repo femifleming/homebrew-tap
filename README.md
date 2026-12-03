@@ -16,7 +16,7 @@ The apps and plug-ins are signed but not notarised. The casks clear the download
 | Install | What you get | Repo |
 |---|---|---|
 | `brew install --cask femifleming/tap/chloaelis` | **Chloaelis**: dual-channel filter, tube and delay instrument with a Lorenz attractor. App, AU, VST3 | [Chloaelis](https://github.com/femifleming/chloaelis) |
-| `brew install --cask femifleming/tap/chloaeilius` | **Chloaeilius**: Chloaelis as spatial audio (Ambisonics). App, AU, VST3 | [Chloaelis](https://github.com/femifleming/chloaelis/tree/main/Chloaeilius) |
+| `brew install --cask femifleming/tap/chloaeilius` | **Chloaeilius**: Chloaelis as spatial audio (Ambisonics). App, AU, VST3, CLAP | [Chloaelis](https://github.com/femifleming/chloaelis/tree/main/Chloaeilius) |
 | `brew install --cask femifleming/tap/cloudfin` | **Cloudfin**: dreamy, floating multi-effect in any order. App, AU, VST3 | [faltung](https://github.com/femifleming/faltung/tree/main/cloudfin) |
 | `brew install --cask femifleming/tap/leitner` | **Leitner**: a spatialization plug-in after Bernhard Leitner and Iannis Xenakis, an Ambisonics encoder (3rd–7th order, 7th by default). App, AU, VST3, CLAP | [Leitner](https://github.com/femifleming/leitner) |
 | `brew install --cask femifleming/tap/ex-gf` | **EX-GF**: nine disting EX-style instruments and effects (Multisample, Poly Wavetable, Poly FM, Poly Exciter, Granulator, Multi-FX, Resonator, Spectral Freeze, Macro Oscillator 2). Apps, AU, VST3 | [ex-gf](https://github.com/femifleming/ex-gf) |

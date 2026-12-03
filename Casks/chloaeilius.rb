@@ -1,6 +1,6 @@
 cask "chloaeilius" do
-  version "0.4.0"
-  sha256 "3ecee16494a8510958eb12f537733615aaeb92940251ba98b0bed939d5e18160"
+  version "0.5.0"
+  sha256 "6ab5ec3a4cfbc301458d6d6d2c1317601c1f46f2eb1d4942f7624fad3d770499"
 
   url "https://github.com/femifleming/chloaelis/releases/download/chloaeilius-v#{version}/Chloaeilius-macOS.zip"
   name "chloaeilius"
@@ -18,11 +18,13 @@ cask "chloaeilius" do
   app "Chloaeilius/Chloaeilius.app"
   audio_unit_plugin "Chloaeilius/Chloaeilius.component"
   vst3_plugin "Chloaeilius/Chloaeilius.vst3"
+  artifact "Chloaeilius/Chloaeilius.clap", target: "~/Library/Audio/Plug-Ins/CLAP/Chloaeilius.clap"
 
   preflight_steps do
     run "/usr/bin/xattr",
         args:         ["-dr", "com.apple.quarantine", "Chloaeilius/Chloaeilius.app",
-                       "Chloaeilius/Chloaeilius.component", "Chloaeilius/Chloaeilius.vst3"],
+                       "Chloaeilius/Chloaeilius.component", "Chloaeilius/Chloaeilius.vst3",
+                       "Chloaeilius/Chloaeilius.clap"],
         chdir:        ".",
         must_succeed: false
   end
