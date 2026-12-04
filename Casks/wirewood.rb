@@ -1,6 +1,6 @@
 cask "wirewood" do
-  version "0.3.0"
-  sha256 "a74aaad54eea70721172102fc120f2caad35d5c2c31d7b9f219fbbbaf05c15a2"
+  version "0.3.1"
+  sha256 "0c7ec4924fd0332092ab34d783176a2ccce97f548205c9dca35804c7c1d5eff6"
 
   url "https://github.com/femifleming/bordwerkzeug/releases/download/wirewood-v#{version}/Wirewood-macOS.zip"
   name "Wirewood"
