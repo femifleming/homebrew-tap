@@ -1,6 +1,6 @@
 cask "neurosonde" do
-  version "1.1.0"
-  sha256 "6f39666f2a547f4c41d2cfa87db08e6f7b331910c22941f8e014c31f5e367cd4"
+  version "1.3.0"
+  sha256 "57c8e64915734182dbdcd5b08284ad97466f98c830240643608fac6cacc64867"
 
   url "https://github.com/femifleming/neurosonde/releases/download/v#{version}/Neurosonde-macOS.zip"
   name "Neurosonde"
