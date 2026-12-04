@@ -22,6 +22,7 @@ The apps and plug-ins are signed but not notarised. The casks clear the download
 | `brew install --cask femifleming/tap/ex-gf` | **EX-GF**: nine disting EX-style instruments and effects (Multisample, Poly Wavetable, Poly FM, Poly Exciter, Granulator, Multi-FX, Resonator, Spectral Freeze, Macro Oscillator 2). Apps, AU, VST3 | [ex-gf](https://github.com/femifleming/ex-gf) |
 | `brew install --cask femifleming/tap/ex-gf-sd-card` | **EX-GF SD card**: the free sample library (multisamples, wavetables, exciters), into `~/Music/EX SD Card` | [ex-gf](https://github.com/femifleming/ex-gf) |
 | `brew install --cask femifleming/tap/nabra` | **Nabra**: knobless tapestry modular synth after Peter Blasser's Nabra. App, AU, VST3 | [nabra](https://github.com/femifleming/nabra) |
+| `brew install --cask femifleming/tap/nabruh` | **Nabruh**: Nabra, up close — the same tapestry synthesizer with a zoom and pan view sized for laptops. App, AU, VST3 | [nabruh](https://github.com/femifleming/nabruh) |
 | `brew install --cask femifleming/tap/pinkiepiesballoonshop` | **Pinkie Pie's Balloon Shop**: a multi-effect you play as balloons. App, AU, VST3 | [PinkiePiesBalloonShop](https://github.com/femifleming/pinkiepiesballoonshop) |
 | `brew install --cask femifleming/tap/pinkiepiesballoonpalace` | **Pinkie Pie's Balloon Palace**: the Balloon Shop in spatial audio, an Ambisonics encoder (1st–7th order, 7th by default). App, AU, VST3, CLAP | [PinkiePiesBalloonShop](https://github.com/femifleming/pinkiepiesballoonshop/tree/main/BalloonPalace) |
 | `brew install --cask femifleming/tap/openprocess` | **openprocess**: loop workspace after Oval's ovalprocess, with a timeline up to 30 minutes that cuts or glides between scenes, and a spectral freeze. App, AU, VST3 | [poppsphere-bundle](https://github.com/femifleming/poppsphere-bundle) |
@@ -80,7 +81,7 @@ brew install --cask femifleming/tap/chloaelis femifleming/tap/chloaeilius \
   femifleming/tap/spreekbuis femifleming/tap/spraakmaker femifleming/tap/tantri femifleming/tap/neurosonde \
   femifleming/tap/sondugrande femifleming/tap/sondugrande-plugin femifleming/tap/oneirophone femifleming/tap/tongval \
   femifleming/tap/umleitung femifleming/tap/flugschreiber femifleming/tap/wirewood femifleming/tap/luftlinie \
-  femifleming/tap/kaats
+  femifleming/tap/kaats femifleming/tap/nabruh
 ```
 
 ## Command-line tools and Linux

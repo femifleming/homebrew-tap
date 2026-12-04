@@ -4,7 +4,7 @@ cask "nabruh" do
 
   url "https://github.com/femifleming/nabruh/releases/download/v#{version}/Nabruh-macOS.zip"
   name "Nabruh"
-  desc "Nabra, up close: the tapestry modular synth with a zoom and pan view (app, VST3, AU)"
+  desc "Nabra, up close: the tapestry modular synth with a zoom and pan view"
   homepage "https://github.com/femifleming/nabruh"
 
   livecheck do
