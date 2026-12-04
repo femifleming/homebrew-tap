@@ -1,6 +1,6 @@
 cask "spreekbuis" do
-  version "2.1.0"
-  sha256 "cf7f978ff2c37b13c2af8a08efeea470815802340b621c39f3405e3d5a637678"
+  version "2.2.0"
+  sha256 "3015810244968f27548b73b344120ab7e9e2c68e5c962b5e45fbe1f5cc14b512"
 
   url "https://github.com/femifleming/spreekbuis/releases/download/v#{version}/spreek-macOS.zip"
   name "spreekbuis"
