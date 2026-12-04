@@ -1,15 +1,26 @@
 cask "umleitung" do
-  version "1.2.0"
-  sha256 "f9cef79f6a9b4feaffb5b543e41b8023908bbd1c58dcc2c30fb3acdbe157c9fe"
+  version "1.3.0"
+  sha256 "35095e5fc4af80816d0b4c4a74b03bb036bb6515e4a7c01756edf7b19dd3cd06"
 
-  url "https://github.com/femifleming/umleitung/releases/download/v#{version}/umleitung-macOS.zip"
+  url "https://github.com/femifleming/bordwerkzeug/releases/download/umleitung-v#{version}/umleitung-macOS.zip"
   name "umleitung"
   desc "Audio router, processor and recorder with virtual devices and app capture"
-  homepage "https://github.com/femifleming/umleitung"
+  homepage "https://github.com/femifleming/bordwerkzeug"
 
+  # one repository, several apps: this one's releases are the tags umleitung-v<version>
   livecheck do
-    url :url
-    strategy :github_latest
+    url "https://github.com/femifleming/bordwerkzeug"
+    regex(/^umleitung[._-]v?(\d+(?:\.\d+)+)$/i)
+    strategy :github_releases do |json, regex|
+      json.map do |release|
+        next if release["draft"] || release["prerelease"]
+
+        match = release["tag_name"]&.match(regex)
+        next if match.blank?
+
+        match[1]
+      end
+    end
   end
 
   depends_on arch: :arm64

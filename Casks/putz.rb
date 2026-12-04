@@ -1,16 +1,26 @@
 cask "putz" do
-  version "1.5.0"
-  sha256 "1c6dd17d6dcbfa7ced71715f6a00cdefeb05abb662251265ded612594af12ae1"
+  version "1.6.0"
+  sha256 "ba8f573c20a1fdeb0a3d24912b7cf572f6b5a78aeb5e00dd2e7e18ae3ee21575"
 
-  url "https://github.com/femifleming/faltung/releases/download/v#{version}/putz-macOS.zip"
+  url "https://github.com/femifleming/bordwerkzeug/releases/download/putz-v#{version}/putz-macOS.zip"
   name "putz"
-  desc "System cleaner: caches, leftovers, crash dumps, duplicates, startup items (part of the faltung suite)"
-  homepage "https://github.com/femifleming/faltung"
+  desc "System cleaner: caches, leftovers, crash dumps, duplicates, startup items"
+  homepage "https://github.com/femifleming/bordwerkzeug"
 
-  # putz ships with faltung's releases (it carries the faltung version)
+  # one repository, several apps: this one's releases are the tags putz-v<version>
   livecheck do
-    url :url
-    strategy :github_latest
+    url "https://github.com/femifleming/bordwerkzeug"
+    regex(/^putz[._-]v?(\d+(?:\.\d+)+)$/i)
+    strategy :github_releases do |json, regex|
+      json.map do |release|
+        next if release["draft"] || release["prerelease"]
+
+        match = release["tag_name"]&.match(regex)
+        next if match.blank?
+
+        match[1]
+      end
+    end
   end
 
   depends_on arch: :arm64

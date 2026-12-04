@@ -1,15 +1,26 @@
 cask "tongval" do
-  version "1.1.0"
-  sha256 "bccb834736b89a9a805b1eb2ae5dff05585b1cb90f848c79621ff74f71f31204"
+  version "1.2.0"
+  sha256 "8346e50f29b40e6b5209cc832c6928f95854c47ac8ceb11a2d74f555e05db1ff"
 
-  url "https://github.com/femifleming/tongval/releases/download/v#{version}/Tongval-macos.zip"
+  url "https://github.com/femifleming/bordwerkzeug/releases/download/tongval-v#{version}/Tongval-macos.zip"
   name "Tongval"
   desc "Dutch course, A0 to B1, with spoken lessons and pronunciation checks"
-  homepage "https://github.com/femifleming/tongval"
+  homepage "https://github.com/femifleming/bordwerkzeug"
 
+  # one repository, several apps: this one's releases are the tags tongval-v<version>
   livecheck do
-    url :url
-    strategy :github_latest
+    url "https://github.com/femifleming/bordwerkzeug"
+    regex(/^tongval[._-]v?(\d+(?:\.\d+)+)$/i)
+    strategy :github_releases do |json, regex|
+      json.map do |release|
+        next if release["draft"] || release["prerelease"]
+
+        match = release["tag_name"]&.match(regex)
+        next if match.blank?
+
+        match[1]
+      end
+    end
   end
 
   depends_on :macos
