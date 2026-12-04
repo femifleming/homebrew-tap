@@ -29,6 +29,7 @@ The apps and plug-ins are signed but not notarised. The casks clear the download
 | `brew install --cask femifleming/tap/quell` | **Quell**: dynamic resonance suppressor. App, AU, VST3 | [poppsphere-bundle](https://github.com/femifleming/poppsphere-bundle) |
 | `brew install --cask femifleming/tap/faltung` | **faltung**: drums, processes and bass for minimal, microhouse, deep house and dubstep: kt1 kit and kt2 loop drum machines, eight drum modules (bd1 sd2 rm3 hh4 cp6 pc7 cl8 tm9), six effects (mc3 micro, dl4 dub, rv5 room, sw6 swing, fl7 filter, gl8 glue), wb1 wub (dubstep / neuro bass) and ms0 master, each with a DEEP button (faltung's deep-house mode, formerly the separate faltung deep); ConvoSolution (convolution reverb), ObliqSound and ObliqSonic (synth and its third-order Ambisonics twin, also a CLAP); and sndstudio, a standalone DAW built from the suite (app only). Apps (in /Applications/faltung), AU, VST3 (ObliqSonic also CLAP); PDF manuals. Each product is also a cask of its own: see below | [faltung](https://github.com/femifleming/faltung) |
 | `brew install --cask femifleming/tap/partials` | **Partials**: additive synthesizer with image resynthesis, in the faltung look. App, AU, VST3; PDF manual | [faltung](https://github.com/femifleming/faltung/tree/main/partials) |
+| `brew install --cask femifleming/tap/luftlinie` | **Luftlinie** and **Lotse**: live air traffic as MIDI — an instrument and a MIDI processor that read open ADS-B flight data. Apps, AU, VST3 | [luftlinie](https://github.com/femifleming/luftlinie) |
 | `brew install --cask femifleming/tap/spreekbuis` | **spreekbuis**: Dutch as an instrument — the Tongval course's words as a tempo-synced lesson loop with karaoke and MIDI out, a granular word cloud with whispered translations, a vowel-chart formant pad, the Dutch g, and an Orca UDP bridge; renders its voice bank with the Mac's best Dutch voice. App, AU, VST3; PDF manual | [spreekbuis](https://github.com/femifleming/spreekbuis) |
 | `brew install --cask femifleming/tap/spraakmaker` | **spraakmaker**: speech computer instrument (Klatt formant synthesis, English and Dutch; an homage after the Phonemer by moddict) with vocoder and vosinger modes, microtonal tunings, 100 presets. App, AU, VST3; PDF manual | [spreekbuis](https://github.com/femifleming/spreekbuis) |
 | `brew install --cask femifleming/tap/sleepcousonique` | **sleepcousonique**: dream-journal patch language and modular editor for the Teenage Engineering SP-1, with its SP-1 firmware. App (macOS; Windows zip on the releases page) | [sleepcousonique](https://github.com/femifleming/sleepcousonique) |
@@ -77,7 +78,7 @@ brew install --cask femifleming/tap/chloaelis femifleming/tap/chloaeilius \
   femifleming/tap/faltung femifleming/tap/partials \
   femifleming/tap/spreekbuis femifleming/tap/spraakmaker femifleming/tap/tantri femifleming/tap/neurosonde \
   femifleming/tap/sondugrande femifleming/tap/sondugrande-plugin femifleming/tap/oneirophone femifleming/tap/tongval \
-  femifleming/tap/umleitung femifleming/tap/flugschreiber femifleming/tap/wirewood
+  femifleming/tap/umleitung femifleming/tap/flugschreiber femifleming/tap/wirewood femifleming/tap/luftlinie
 ```
 
 ## Command-line tools and Linux
