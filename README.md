@@ -38,12 +38,14 @@ The apps and plug-ins are signed but not notarised. The casks clear the download
 | `brew install --cask femifleming/tap/orca-seaflake-tt-alt` | **Orca Seaflake TT Alt** (beta): the same with alt+o to the stock Teletype screens (16 scenes, no Teletype help). App | [orca_seaflake/teletype (alt)](https://github.com/femifleming/orca_seaflake/tree/teletype-alt/teletype) |
 | `brew install --cask femifleming/tap/tantri` | **Tantri**: physically modelled sitar, tabla and tanpura in just-intonation shrutis; **Tantri Akasha** and **Tantri Akasha FX**, the same as moving Ambisonic sources (1st–7th order) with a 3D view, Doppler, early reflections and four modulators. Apps, AU, VST3; Akasha also CLAP; PDF manual | [tantri](https://github.com/femifleming/tantri) |
 | `brew install --cask femifleming/tap/neurosonde` | **Neurosonde**: an audio effect that trains a neural network (VAE, GRU, self-organising map) on what it hears and resynthesises it through 18 engines (DDSP, granular Hopfield recall, modal, bowed, scanned, swarm …), with gain staging and a lab page; **Neurosonde Space**, the same into Ambisonics / binaural. Apps, AU, VST3; PDF manual | [neurosonde](https://github.com/femifleming/neurosonde) |
-| `brew install --cask femifleming/tap/putz` | **putz**: Mac cleaner in the faltung look — caches, app and plug-in leftovers, crash dumps, duplicates, orphaned files, startup items, disk map. App (Apple Silicon, macOS 14+) | [faltung](https://github.com/femifleming/faltung/tree/main/putz) |
-| `brew install --cask femifleming/tap/umleitung` | **umleitung**: route, process and record the Mac's sound in the faltung look — virtual devices, app capture, plug-ins, recorder, hi-fi system eq. App (Apple Silicon, macOS 14+; Windows and Linux builds on the releases page) | [umleitung](https://github.com/femifleming/umleitung) |
+| `brew install --cask femifleming/tap/putz` | **putz**: cleaner — caches, app and plug-in leftovers, crash dumps, duplicates, orphaned files, startup items, disk map. App (Apple Silicon, macOS 14+; Windows and Linux builds on the releases page) | [bordwerkzeug](https://github.com/femifleming/bordwerkzeug) |
+| `brew install --cask femifleming/tap/umleitung` | **umleitung**: route, process and record the Mac's sound — virtual devices, app capture, plug-ins, recorder, hi-fi system eq. App (Apple Silicon, macOS 14+; Windows and Linux builds on the releases page) | [bordwerkzeug](https://github.com/femifleming/bordwerkzeug) |
 | `brew install --cask femifleming/tap/sondugrande` | **Sondugrande**: SoundGrain's drawn grain trajectories in 3D, encoded to Ambisonics (up to 7th order) with binaural monitoring. App (Apple Silicon) | [sondugrande](https://github.com/femifleming/sondugrande) |
 | `brew install --cask femifleming/tap/sondugrande-plugin` | **Sondugrande plug-in**: Sondugrande in your DAW. VST3, CLAP | [sondugrande](https://github.com/femifleming/sondugrande) |
 | `brew install --cask femifleming/tap/oneirophone` | **Oneirophone**: an instrument of difference tones, after Alex Chechile. App, AU, VST3; PDF manual | [oneirophone](https://github.com/femifleming/oneirophone) |
-| `brew install --cask femifleming/tap/tongval` | **Tongval**: a Dutch course from zero to B1 that speaks every line and listens when you say it back. App | [tongval](https://github.com/femifleming/tongval) |
+| `brew install --cask femifleming/tap/tongval` | **Tongval**: a Dutch course from zero to B1 that speaks every line and listens when you say it back. App (Windows and Linux builds on the releases page) | [bordwerkzeug](https://github.com/femifleming/bordwerkzeug) |
+| `brew install --cask femifleming/tap/flugschreiber` | **Flugschreiber**: notes, and everything for applying to residencies, grants and open calls — a board of deadlines, materials, a checker for spelling and style. App (Apple Silicon, macOS 14+) | [bordwerkzeug](https://github.com/femifleming/bordwerkzeug) |
+| `brew install --cask femifleming/tap/wirewood` | **Wirewood**: a workbench for learning to code for sound and hardware, 26 modules of short checked lessons. App (Apple Silicon) | [bordwerkzeug](https://github.com/femifleming/bordwerkzeug) |
 | `brew install --cask femifleming/tap/uniqlo-screensaver` | **UNIQLO SCREENSAVER** (unofficial fan rebuild): the old Flash UNIQLO SCREENSAVER and UNIQLOCK seasons 1–6 as a native macOS screen saver, with its films and music (about 750 MB). Not affiliated with UNIQLO. Screen saver (macOS 13+; Windows zip on the releases page) | [uniqlo-screensaver](https://github.com/femifleming/uniqlo-screensaver) |
 
 
@@ -75,7 +77,7 @@ brew install --cask femifleming/tap/chloaelis femifleming/tap/chloaeilius \
   femifleming/tap/faltung femifleming/tap/partials \
   femifleming/tap/spreekbuis femifleming/tap/spraakmaker femifleming/tap/tantri femifleming/tap/neurosonde \
   femifleming/tap/sondugrande femifleming/tap/sondugrande-plugin femifleming/tap/oneirophone femifleming/tap/tongval \
-  femifleming/tap/umleitung
+  femifleming/tap/umleitung femifleming/tap/flugschreiber femifleming/tap/wirewood
 ```
 
 ## Command-line tools and Linux
