@@ -1,6 +1,6 @@
 cask "umleitung" do
-  version "1.3.0"
-  sha256 "35095e5fc4af80816d0b4c4a74b03bb036bb6515e4a7c01756edf7b19dd3cd06"
+  version "1.4.0"
+  sha256 "d266427a4a02b2c41cb9977ffae16747d8ed40345f408a8df34ab11aeebdb9a5"
 
   url "https://github.com/femifleming/bordwerkzeug/releases/download/umleitung-v#{version}/umleitung-macOS.zip"
   name "umleitung"
