@@ -5,8 +5,8 @@
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/femifleming/orca_seaflake/releases/download/v0.11.1/Pilot-Sealflake-1.2.0-windows-x64.zip",
-            "hash": "ca0aa4bc6246d919739043acdac5735366e07fea4b5ef1badc06ec562b7b1467",
+            "url": "https://github.com/femifleming/orca_seaflake/releases/download/v0.11.4/Pilot-Sealflake-1.2.0-windows-x64.zip",
+            "hash": "4083e2f0cd07a3ce9ec6549e7aa236d8b49e0ba01e00f395e7daca959fe00624",
             "extract_dir": "Pilot-Sealflake-1.2.0-windows-x64"
         }
     },

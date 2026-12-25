@@ -1,9 +1,9 @@
 cask "orca-seaflake" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.11.1"
-  sha256 arm:   "8ec3ccc8ca6f1d61cb156ccd2f5225c9e688cdd7b7e3d55b535c0b47926b705c",
-         intel: "e9aeda6d215d2d8c7606cf5f17d8aafcaff0ff380934915c44dee9aac764e1b7"
+  version "0.11.4"
+  sha256 arm:   "494adb2f02e66bf9a6b1c2d11a5ef1960792406cfe052d816050bd40e311ea29",
+         intel: "50735a0896fa960a41bfa5a89676fbc246d29d4489be709140424c536fc043ea"
 
   url "https://github.com/femifleming/orca_seaflake/releases/download/v#{version}/Orca-Seaflake-#{version}-darwin-#{arch}.zip"
   name "orca seaflake"
