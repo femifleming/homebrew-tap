@@ -4,7 +4,7 @@ cask "warteschleife" do
 
   url "https://github.com/femifleming/bordwerkzeug/releases/download/warteschleife-v#{version}/Warteschleife-macOS.zip"
   name "warteschleife"
-  desc "Music player with smart playlists by bpm, genre, label and vibe, sent back to Music"
+  desc "Music player with smart playlists by bpm, genre, label and vibe"
   homepage "https://github.com/femifleming/bordwerkzeug"
 
   # one repository, several apps: this one's releases are the tags warteschleife-v<version>
@@ -35,7 +35,7 @@ cask "warteschleife" do
         must_succeed: false
   end
 
-  # no zap: what the app learns about your songs lives in ~/Library/Application Support/warteschleife and is yours to keep
+  # no zap: what it learns lives in ~/Library/Application Support/warteschleife and is yours to keep
 
   caveats <<~EOS
     Your music files are never changed. What warteschleife learns is kept in
