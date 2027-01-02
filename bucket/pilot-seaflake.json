@@ -1,0 +1,19 @@
+{
+    "version": "1.2.1",
+    "description": "Pilot Seaflake: synth for Orca with Teletype and Just Friends built in (app + VST3)",
+    "homepage": "https://github.com/femifleming/orca_seaflake/tree/main/pilot",
+    "license": "GPL-2.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/femifleming/orca_seaflake/releases/download/v0.12.2/Pilot-Seaflake-1.2.1-windows-x64.zip",
+            "hash": "dcf5c0b9b43709e03706e12af3d3bad27ac579f1c53f57a67b87a0860b473bf7",
+            "extract_dir": "Pilot-Seaflake-1.2.1-windows-x64"
+        }
+    },
+    "bin": [["Pilot Seaflake.exe", "pilot-seaflake"]],
+    "shortcuts": [["Pilot Seaflake.exe", "Pilot Seaflake"]],
+    "notes": [
+        "The VST3 plug-in is at $dir\\Pilot Seaflake.vst3.",
+        "Copy it to C:\\Program Files\\Common Files\\VST3 (needs admin), or add $dir to your DAW's VST3 search paths."
+    ]
+}

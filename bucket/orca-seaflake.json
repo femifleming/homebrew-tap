@@ -1,12 +1,12 @@
 {
-    "version": "0.12.1",
+    "version": "0.12.2",
     "description": "Orca Seaflake: live-coding grid sequencer for MIDI, OSC and UDP, with Song Mode",
     "homepage": "https://github.com/femifleming/orca_seaflake",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/femifleming/orca_seaflake/releases/download/v0.12.1/Orca-Seaflake-0.12.1-win32-x64.zip",
-            "hash": "245df98073304979c56d8a86b681e2fa8c9e51fd6070d26f036e5ac91360d3b3",
+            "url": "https://github.com/femifleming/orca_seaflake/releases/download/v0.12.2/Orca-Seaflake-0.12.2-win32-x64.zip",
+            "hash": "2953bc33094ccbd3fe6d0139f8811ead34f118dc9863bc22200b0915473b3ed6",
             "extract_dir": "Orca-Seaflake-win32-x64"
         }
     },

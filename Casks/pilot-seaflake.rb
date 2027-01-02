@@ -1,9 +1,9 @@
-cask "pilot-sealflake" do
-  version "1.2.0,0.12.1"
-  sha256 "a97d46b111e6710cfcfbb1e0ea05c5c3d538a1efa4e51d0819e10ad1b3b6cb87"
+cask "pilot-seaflake" do
+  version "1.2.1,0.12.2"
+  sha256 "1589e2890b4d1fdaf8046084b4288003f0aaaf91c3b648464d00b9cfe856e0a1"
 
-  url "https://github.com/femifleming/orca_seaflake/releases/download/v#{version.csv.second}/Pilot-Sealflake-#{version.csv.first}-macos.zip"
-  name "pilot sealflake"
+  url "https://github.com/femifleming/orca_seaflake/releases/download/v#{version.csv.second}/Pilot-Seaflake-#{version.csv.first}-macos.zip"
+  name "pilot seaflake"
   desc "Synth for Orca with Teletype and Just Friends built in"
   homepage "https://github.com/femifleming/orca_seaflake/tree/main/pilot"
 
@@ -14,9 +14,9 @@ cask "pilot-sealflake" do
 
   depends_on :macos
 
-  app "Pilot Sealflake #{version.csv.first}/Pilot Sealflake.app"
-  audio_unit_plugin "Pilot Sealflake #{version.csv.first}/Pilot Sealflake.component"
-  vst3_plugin "Pilot Sealflake #{version.csv.first}/Pilot Sealflake.vst3"
+  app "Pilot Seaflake #{version.csv.first}/Pilot Seaflake.app"
+  audio_unit_plugin "Pilot Seaflake #{version.csv.first}/Pilot Seaflake.component"
+  vst3_plugin "Pilot Seaflake #{version.csv.first}/Pilot Seaflake.vst3"
 
   # ad-hoc signed, not notarised: clear the download quarantine (before they're moved into place) so they open
   preflight_steps do
@@ -27,6 +27,8 @@ cask "pilot-sealflake" do
   end
 
   zap trash: [
+    "~/Library/Application Support/Pilot Seaflake",
+    "~/Library/Application Support/Pilot Seaflake.settings",
     "~/Library/Application Support/Pilot Sealflake",
     "~/Library/Application Support/Pilot Sealflake.settings",
   ]
