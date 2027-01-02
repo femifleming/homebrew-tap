@@ -1,6 +1,6 @@
 cask "flugschreiber" do
-  version "2.0.0"
-  sha256 "b6b5de100cc2ad1dd46e9479622c1998c30cf19ff51a02b2b4f1adc581e5ea24"
+  version "2.1.0"
+  sha256 "aa2b94e2a6ae37f4a788600986559cb0b90d0744032b510f341583308a2a26cd"
 
   url "https://github.com/femifleming/bordwerkzeug/releases/download/flugschreiber-v#{version}/Flugschreiber-macOS.zip"
   name "Flugschreiber"
