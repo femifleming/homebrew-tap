@@ -1,6 +1,6 @@
 cask "putz" do
-  version "1.6.0"
-  sha256 "ba8f573c20a1fdeb0a3d24912b7cf572f6b5a78aeb5e00dd2e7e18ae3ee21575"
+  version "1.7.0"
+  sha256 "acbabcdf4eb44cec30c272afe12a83d9c351cec0b709ea42d81d8cca32b357ec"
 
   url "https://github.com/femifleming/bordwerkzeug/releases/download/putz-v#{version}/putz-macOS.zip"
   name "putz"
@@ -23,8 +23,7 @@ cask "putz" do
     end
   end
 
-  depends_on arch: :arm64
-  depends_on macos: :sonoma
+  depends_on macos: :monterey
 
   app "putz.app"
 

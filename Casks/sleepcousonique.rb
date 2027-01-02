@@ -1,6 +1,6 @@
 cask "sleepcousonique" do
-  version "1.5.0"
-  sha256 "5059266951a621687ae6c3821293d86d00790190202ac2e3a939780f8095a2fc"
+  version "1.6.0"
+  sha256 "0cebfaaa9214ff63e61bf5a2efbb7f87afdd511c0df0bb42e3b2a4f5dc741230"
 
   url "https://github.com/femifleming/sleepcousonique/releases/download/v#{version}/sleepcousonique-macOS.zip"
   name "sleepcousonique"
