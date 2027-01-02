@@ -9,12 +9,12 @@ class PilotSealflake < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/femifleming/orca_seaflake/releases/download/v0.11.4/Pilot-Sealflake-1.2.0-linux-x64.tar.gz"
-      sha256 "584a34f3ad37b390e2b0d8c35ed55b5b0123c99d4577c047375abf49badeda33"
+      url "https://github.com/femifleming/orca_seaflake/releases/download/v0.12.1/Pilot-Sealflake-1.2.0-linux-x64.tar.gz"
+      sha256 "15e175fe28fabe5ac409f7e69100b6faecd7d9e4ce0e05946e29d89388cdf5dd"
     end
     on_arm do
-      url "https://github.com/femifleming/orca_seaflake/releases/download/v0.11.4/Pilot-Sealflake-1.2.0-linux-arm64.tar.gz"
-      sha256 "076d9c1f6c490dceeac557ac979a30c4cb74c96c1b2ea55233ab87221f071b50"
+      url "https://github.com/femifleming/orca_seaflake/releases/download/v0.12.1/Pilot-Sealflake-1.2.0-linux-arm64.tar.gz"
+      sha256 "bba10b0b2b92a69ef28ee7d1cfee087461a7e6cf9280679bef5ada29c39266ff"
     end
   end
 
