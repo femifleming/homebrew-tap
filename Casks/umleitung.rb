@@ -1,6 +1,6 @@
 cask "umleitung" do
-  version "1.4.0"
-  sha256 "8ebcd99d3f6ff7a7f60ad81e77f357e23db0a6996119c7a190fdccdeda927c79"
+  version "1.5.0"
+  sha256 "19d9c8c208fd09a903d2231e5afb8c56ea49b321aac473f29e6998fd31b8f1fb"
 
   url "https://github.com/femifleming/bordwerkzeug/releases/download/umleitung-v#{version}/umleitung-macOS.zip"
   name "umleitung"
@@ -23,8 +23,7 @@ cask "umleitung" do
     end
   end
 
-  depends_on arch: :arm64
-  depends_on macos: :sonoma
+  depends_on macos: :big_sur
 
   app "umleitung.app"
 
