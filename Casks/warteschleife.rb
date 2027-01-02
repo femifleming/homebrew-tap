@@ -1,6 +1,6 @@
 cask "warteschleife" do
-  version "2.13.2"
-  sha256 "901ef4c27f4e71222df1f934440cbf3b6db49b5d0f24cd706cea3792b4316aef"
+  version "2.14.0"
+  sha256 "f90c6f9274802c470a53a24680bb13b5be0cae9570532088542a41a83f73ee77"
 
   url "https://github.com/femifleming/bordwerkzeug/releases/download/warteschleife-v#{version}/Warteschleife-macOS.zip"
   name "warteschleife"
