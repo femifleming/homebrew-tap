@@ -47,6 +47,7 @@ The apps and plug-ins are signed but not notarised. The casks clear the download
 | `brew install --cask femifleming/tap/oneirophone` | **Oneirophone**: an instrument of difference tones, after Alex Chechile. App, AU, VST3; PDF manual | [oneirophone](https://github.com/femifleming/oneirophone) |
 | `brew install --cask femifleming/tap/tongval` | **Tongval**: a Dutch course from zero to B1 that speaks every line and listens when you say it back. App (Windows and Linux builds on the releases page) | [bordwerkzeug](https://github.com/femifleming/bordwerkzeug) |
 | `brew install --cask femifleming/tap/flugschreiber` | **Flugschreiber**: notes, and everything for applying to residencies, grants and open calls: a planner that reads the link of a call, a board of deadlines, an organiser for loose notes, a checker for spelling and style. App (Apple Silicon, macOS 14+); Windows and Linux packages are on its releases page | [bordwerkzeug](https://github.com/femifleming/bordwerkzeug) |
+| `brew install --cask femifleming/tap/warteschleife` | **warteschleife**: a music player over the Music library, with smart playlists by bpm, genre, label and vibe that it sends back to Music for the iPhone. App (Apple Silicon and Intel, macOS 14+) | [bordwerkzeug](https://github.com/femifleming/bordwerkzeug) |
 | `brew install --cask femifleming/tap/wirewood` | **Wirewood**: a workbench for learning to code for sound and hardware, 26 modules of short checked lessons. App (Apple Silicon) | [bordwerkzeug](https://github.com/femifleming/bordwerkzeug) |
 | `brew install --cask femifleming/tap/uniqlo-screensaver` | **UNIQLO SCREENSAVER** (unofficial fan rebuild): the old Flash UNIQLO SCREENSAVER and UNIQLOCK seasons 1–6 as a native macOS screen saver, with its films and music (about 750 MB). Not affiliated with UNIQLO. Screen saver (macOS 13+; Windows zip on the releases page) | [uniqlo-screensaver](https://github.com/femifleming/uniqlo-screensaver) |
 
@@ -79,7 +80,7 @@ brew install --cask femifleming/tap/chloaelis femifleming/tap/chloaeilius \
   femifleming/tap/faltung femifleming/tap/partials \
   femifleming/tap/spreekbuis femifleming/tap/spraakmaker femifleming/tap/tantri femifleming/tap/neurosonde \
   femifleming/tap/sondugrande femifleming/tap/sondugrande-plugin femifleming/tap/oneirophone femifleming/tap/tongval \
-  femifleming/tap/umleitung femifleming/tap/flugschreiber femifleming/tap/wirewood \
+  femifleming/tap/umleitung femifleming/tap/flugschreiber femifleming/tap/warteschleife femifleming/tap/wirewood \
   femifleming/tap/kaats femifleming/tap/nabruh
 ```
 
